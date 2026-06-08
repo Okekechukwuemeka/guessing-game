@@ -1,3 +1,4 @@
+// DOM elements 
 let secretNumber = Math.floor(Math.random() * 20)
 let guessInput = document.querySelector("#guessInput")
 let guessBtn = document.querySelector("#guessBtn")
@@ -5,8 +6,9 @@ let resetBtn = document.querySelector("#resetBtn")
 let hint = document.querySelector("#hint")
 let nAttempts = document.querySelector("#numOfAttempts")
 let gameOver = false 
-let attempts = 0
+let attempts = 0 
 
+// Takes focus to the edit box after loading 
 window.onload = () => guessInput.focus()
 
 guessBtn.addEventListener("click", guess) 
